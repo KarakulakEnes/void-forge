@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5e6f708192a3b4c5d6e7f8091a2b3c4, type: 3}
+  m_Name: IdleGameBalance
+  m_EditorClassIdentifier: Assembly-CSharp::IdleGame.Core.IdleGameBalanceTable
+  rows:
+  - rowNumber: 1
+    displayName: Wanderer Camp
+    baseCycleDuration: 1.01
+    rewardCurve: 0
+    baseReward: 1
+    rewardGrowth: 1
+    unlockCost: 2.88
+    upgradeBase: 2.88
+    upgradeGrowth: 1.149
+    automationCost: 1000
+  - rowNumber: 2
+    displayName: Scavenger Caravan
+    baseCycleDuration: 3
+    rewardCurve: 0
+    baseReward: 90
+    rewardGrowth: 1
+    unlockCost: 60
+    upgradeBase: 69
+    upgradeGrowth: 1.149
+    automationCost: 15000
+  - rowNumber: 3
+    displayName: Black Market
+    baseCycleDuration: 6
+    rewardCurve: 0
+    baseReward: 810
+    rewardGrowth: 1
+    unlockCost: 720
+    upgradeBase: 828
+    upgradeGrowth: 1.15
+    automationCost: 100000
+  - rowNumber: 4
+    displayName: Forsaken Inn
+    baseCycleDuration: 12
+    rewardCurve: 0
+    baseReward: 4320
+    rewardGrowth: 1
+    unlockCost: 8640
+    upgradeBase: 9500
+    upgradeGrowth: 1.149
+    automationCost: 500000
+  - rowNumber: 5
+    displayName: Smuggler Network
+    baseCycleDuration: 24
+    rewardCurve: 0
+    baseReward: 51800
+    rewardGrowth: 1
+    unlockCost: 103600
+    upgradeBase: 110000
+    upgradeGrowth: 1.149
+    automationCost: 1200000
+  - rowNumber: 6
+    displayName: Relic Workshop
+    baseCycleDuration: 96
+    rewardCurve: 0
+    baseReward: 622000
+    rewardGrowth: 1
+    unlockCost: 1240000
+    upgradeBase: 1350000
+    upgradeGrowth: 1.149
+    automationCost: 10000000
+  - rowNumber: 7
+    displayName: Shadow Guild
+    baseCycleDuration: 150
+    rewardCurve: 0
+    baseReward: 7460000
+    rewardGrowth: 1
+    unlockCost: 14930000
+    upgradeBase: 16000000
+    upgradeGrowth: 1.149
+    automationCost: 111110000
+  - rowNumber: 8
+    displayName: Hollow Port
+    baseCycleDuration: 250
+    rewardCurve: 0
+    baseReward: 89580000
+    rewardGrowth: 1
+    unlockCost: 179160000
+    upgradeBase: 190000000
+    upgradeGrowth: 1.149
+    automationCost: 555560000
+  - rowNumber: 9
+    displayName: Crimson Citadel
+    baseCycleDuration: 400
+    rewardCurve: 0
+    baseReward: 1070000000
+    rewardGrowth: 1
+    unlockCost: 2150000000
+    upgradeBase: 2300000000
+    upgradeGrowth: 1.149
+    automationCost: 10000000000
+  - rowNumber: 10
+    displayName: Eternal Throne
+    baseCycleDuration: 550
+    rewardCurve: 0
+    baseReward: 30000000000
+    rewardGrowth: 1
+    unlockCost: 25790000000
+    upgradeBase: 55000000000
+    upgradeGrowth: 1.149
+    automationCost: 100000000000

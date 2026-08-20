@@ -1,0 +1,104 @@
+# Unity — https://github.com/github/gitignore/blob/main/Unity.gitignore
+# Proje alt klasörde olduğu için yollar kökte sabitlenmedi (Library/, Assets/ ... her seviyede eşleşir).
+
+.utmp/
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.log
+
+# Blender yedek dosyaları
+*.blend1
+*.blend1.meta
+
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Asset Store Tools (gerekirse aç)
+# [Aa]ssets/AssetStoreTools*
+
+# JetBrains Rider
+[Aa]ssets/Plugins/Editor/JetBrains*
+*.DotSettings.user
+.idea/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity ürettiği meta (yalnızca bu uzantılar)
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+sysinfo.txt
+mono_crash.*
+
+# Build çıktıları
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+*.app
+*.ipa
+*.exe
+*.msi
+
+crashlytics-build.properties
+
+# TestRunner
+InitTestScene*.unity*
+
+# Addressables
+ServerData/
+[Aa]ssets/StreamingAssets/aa*
+[Aa]ssets/AddressableAssetsData/link.xml*
+[Aa]ssets/Addressables_Temp*
+[Aa]ssets/AddressableAssetsData/*/*.bin*
+
+# Visual Scripting otomatik dosyalar
+[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db
+[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db.meta
+[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers
+[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers.meta
+
+[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Plastic SCM / Unity Version Control kalıntıları
+.plastic/
+ignore.conf
+
+# İşletim sistemi
+.DS_Store
+.DS_Store*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Unity crash / debug
+BurstDebugInformation_DoNotShip/
+[Aa]ssets/InitTestScene*.unity*

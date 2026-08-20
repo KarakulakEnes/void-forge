@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40c80824cbb64e046aba56d189c6ffb9, type: 3}
+  m_Name: ChestOpenSprites
+  m_EditorClassIdentifier: Assembly-CSharp::IdleGame.UI.ChestOpenSpriteSet
+  frames:
+  - {fileID: 4412092037575625809, guid: 012027c18d1a7af49b7a918eb1b3464d, type: 3}
+  - {fileID: 7172302626934589585, guid: 012027c18d1a7af49b7a918eb1b3464d, type: 3}
+  - {fileID: 6473179427522283766, guid: 012027c18d1a7af49b7a918eb1b3464d, type: 3}
+  - {fileID: 1195132913951054662, guid: 012027c18d1a7af49b7a918eb1b3464d, type: 3}
+  - {fileID: 8860081773659155862, guid: 012027c18d1a7af49b7a918eb1b3464d, type: 3}
+  - {fileID: 1572589498405329347, guid: 012027c18d1a7af49b7a918eb1b3464d, type: 3}
+  - {fileID: 6846079542767015026, guid: 012027c18d1a7af49b7a918eb1b3464d, type: 3}
+  - {fileID: -5588699738006391036, guid: 012027c18d1a7af49b7a918eb1b3464d, type: 3}
+  - {fileID: 8393509922311977542, guid: 012027c18d1a7af49b7a918eb1b3464d, type: 3}
+  - {fileID: -5969354103458814208, guid: 012027c18d1a7af49b7a918eb1b3464d, type: 3}
+  - {fileID: 1658877105197209330, guid: 012027c18d1a7af49b7a918eb1b3464d, type: 3}
+  - {fileID: -2696652577747051755, guid: 012027c18d1a7af49b7a918eb1b3464d, type: 3}
+  idleFrameIndex: 0
+  holdFrameIndex: 0
+  frameDuration: 0.06

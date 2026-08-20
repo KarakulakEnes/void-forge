@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 864ccd16973aa3b4faf56961882fb136, type: 3}
+  m_Name: ItemRarityIcons
+  m_EditorClassIdentifier: Assembly-CSharp::IdleGame.Army.ItemRarityIconSet
+  icons:
+  - {fileID: 21300000, guid: 64ad227aeb0d3ad48bfe423c30a3183f, type: 3}
+  - {fileID: 21300000, guid: 4034df9715da3e8448956307902d5b96, type: 3}
+  - {fileID: 21300000, guid: c2b2e9d814aa0194cbda17ebd37f3067, type: 3}
+  - {fileID: 21300000, guid: b1effa8263d4c754d8746266b552cd6e, type: 3}
+  - {fileID: 21300000, guid: 7e7a16798afbbad45b0994a48c2be329, type: 3}
+  - {fileID: 21300000, guid: 1db9d1f747178544e97ddfa373afb8b9, type: 3}
+  - {fileID: 21300000, guid: 3bba8d48dcec60c418e3e8d0000f97fe, type: 3}
+  - {fileID: 21300000, guid: 5a6fec08a868e234a98d9775cc4a8d1c, type: 3}
+  - {fileID: 21300000, guid: 2fb62f503f181754eb401334275a9c2d, type: 3}
+  - {fileID: 21300000, guid: 9675714fc52f2044eac90a7308b58ed3, type: 3}
+  - {fileID: 21300000, guid: 4a94c191dacc66f409aebcd3f542d11f, type: 3}
+  - {fileID: 21300000, guid: ada3da8b950d4a14ea18eb7d9f8b9a38, type: 3}
+  - {fileID: 21300000, guid: ed8b6d09cc6d9344296a99983be8c444, type: 3}
+  - {fileID: 21300000, guid: 0d6c3221a148b7649b9108f45b26e83d, type: 3}
+  - {fileID: 21300000, guid: 2d656b44d362aba4cb6b5274aa8488ef, type: 3}
+  - {fileID: 21300000, guid: f1391f82f08e88044bd9fe62905543be, type: 3}
+  - {fileID: 21300000, guid: 5f159858725a30f4bb54bb9e0c9aa32f, type: 3}
+  - {fileID: 21300000, guid: e7d23408a6c448e41b44c031ba235b42, type: 3}
+  - {fileID: 21300000, guid: a24807f2b6043814c83f1eeb8a6b9a90, type: 3}
+  - {fileID: 21300000, guid: 503150db6e561694aa3d73c09cd73ca5, type: 3}
+  - {fileID: 21300000, guid: ff0e24f2f4375d94c85d8f09a237544f, type: 3}
+  - {fileID: 21300000, guid: a7e7e0e0891a0ec44bc456e84dac831e, type: 3}

@@ -1,0 +1,58 @@
+# Unity YAML: tutarlı satır sonu, binary merge çakışmasını azaltır
+* text=auto eol=lf
+
+*.cs diff=csharp text
+*.shader text
+*.cginc text
+*.hlsl text
+*.compute text
+*.json text
+*.xml text
+*.txt text
+*.md text
+
+*.meta text eol=lf
+*.unity text eol=lf
+*.prefab text eol=lf
+*.anim text eol=lf
+*.controller text eol=lf
+*.overrideController text eol=lf
+*.physicMaterial text eol=lf
+*.physicsMaterial2D text eol=lf
+*.asset text eol=lf
+*.mat text eol=lf
+*.mask text eol=lf
+*.brush text eol=lf
+*.giparams text eol=lf
+*.preset text eol=lf
+*.spriteatlas text eol=lf
+*.terrainlayer text eol=lf
+*.guiskin text eol=lf
+*.uss text eol=lf
+*.uxml text eol=lf
+*.asmdef text eol=lf
+*.asmref text eol=lf
+*.inputactions text eol=lf
+
+# Binary varlıklar (Git LFS kullanırsan bu satırları LFS ile değiştir)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.tif binary
+*.tiff binary
+*.psd binary
+*.exr binary
+*.hdr binary
+*.fbx binary
+*.obj binary
+*.dae binary
+*.3ds binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.mp4 binary
+*.mov binary
+*.ttf binary
+*.otf binary
+*.dll binary
